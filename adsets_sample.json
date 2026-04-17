@@ -1,0 +1,14 @@
+[
+  {
+    "name": "AdSet_Pria_25-35",
+    "pattern": "hook_01__*,hook_02__*"
+  },
+  {
+    "name": "AdSet_Wanita_25-35",
+    "pattern": "hook_03__*,hook_04__*"
+  },
+  {
+    "name": "AdSet_Remarketing",
+    "files": ["hook_01__body_01__cta_01.mp4", "hook_02__body_02__cta_01.mp4"]
+  }
+]
